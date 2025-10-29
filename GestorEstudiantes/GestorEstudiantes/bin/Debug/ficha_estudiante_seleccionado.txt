@@ -1,0 +1,9 @@
+Ficha del Estudiante
+
+Nombre: Ana Torres
+Edad: 21
+Nota 1: 4,5
+Nota 2: 3,2
+Nota 3: 5,0
+Género: Femenino
+Actividades: Música, Arte
